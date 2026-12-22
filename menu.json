@@ -125,15 +125,16 @@
     },
     {
       "id": "item-fish-Mandi",
+      "name": "Surbiya Yemen Fish Mandi",
       "categoryId": "Mandi",
-      "group": "Surbiya Yemen Mandi",
-      "name": "Fish Mandi",
-      "note": "Price depends on available fresh catch — please ask our waiter for today's rate",
+      "group": "Specials",
       "diet": "non-veg",
-      "signature": false,
+      "day": "",
+      "note": "Price depends on available fresh catch — please ask our waiter for today's rate",
+      "signature": true,
       "available": true,
       "pricingType": "market",
-      "priceLabel": "Market Price"
+      "priceLabel": "Pre-Order Only(1 Day Prior)"
     },
     {
       "id": "item-beef-pollichath-Mandi",
