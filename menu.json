@@ -1096,6 +1096,19 @@
       "available": true,
       "pricingType": "single",
       "price": 90
+    },
+    {
+      "id": "item-pinacolada-mojito-mxz6nt74",
+      "name": "PinaColada Mojito",
+      "categoryId": "drinks",
+      "group": "Mojitos",
+      "diet": "veg",
+      "day": "",
+      "note": "",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 100
     }
   ]
 }
