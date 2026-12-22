@@ -427,12 +427,12 @@
     },
     {
       "id": "item-wednesday-cheesy-periperi",
+      "name": "Cheesy Peri Peri Alfaham Mandi",
       "categoryId": "days-special",
       "group": "Weekly Chef Specials",
-      "day": "Wednesday Special",
-      "name": "Cheesy Peri Peri Alfaham Mandi",
-      "note": "Available Wednesdays — peri-peri grilled chicken topped with molten cheese",
       "diet": "non-veg",
+      "day": "Wednesday Special",
+      "note": "Available Wednesdays — peri-peri grilled chicken topped with molten cheese",
       "signature": true,
       "available": true,
       "pricingType": "variants",
@@ -446,11 +446,11 @@
             },
             {
               "label": "Half",
-              "price": 540
+              "price": 520
             },
             {
               "label": "Full",
-              "price": 1050
+              "price": 1020
             }
           ]
         },
@@ -467,7 +467,7 @@
             },
             {
               "label": "Full",
-              "price": 800
+              "price": 820
             }
           ]
         }
