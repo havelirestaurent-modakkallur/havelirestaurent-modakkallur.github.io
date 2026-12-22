@@ -1132,6 +1132,28 @@
       "available": true,
       "pricingType": "single",
       "price": 90
+    },
+    {
+      "id": "item-chilli-chicken-mxz705vd",
+      "name": "Chilli Chicken",
+      "categoryId": "fried-rice",
+      "group": "Sides",
+      "diet": "non-veg",
+      "day": "",
+      "note": "",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Half",
+          "price": 170
+        },
+        {
+          "label": "Full",
+          "price": 340
+        }
+      ]
     }
   ]
 }
