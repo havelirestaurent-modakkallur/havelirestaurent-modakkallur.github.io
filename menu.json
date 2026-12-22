@@ -279,26 +279,27 @@
     },
     {
       "id": "item-kanthari-alfaham-Mandi",
+      "name": "Eri Pori Kanthari Alfaham Mandi",
       "categoryId": "Mandi",
       "group": "Alfaham Mandi",
-      "name": "Eri Pori Kanthari Alfaham Mandi",
-      "note": "Bird's-eye Kanthari chilli kick infused into smoky grilled chicken",
       "diet": "non-veg",
+      "day": "",
+      "note": "Bird's-eye Kanthari chilli kick infused into smoky grilled chicken",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 240
+          "price": 260
         },
         {
           "label": "Half",
-          "price": 460
+          "price": 510
         },
         {
           "label": "Full",
-          "price": 900
+          "price": 990
         }
       ]
     },
