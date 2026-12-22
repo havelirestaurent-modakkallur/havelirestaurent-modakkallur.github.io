@@ -331,7 +331,7 @@
     },
     {
       "id": "item-monday-theenil",
-      "name": "Theenil Pollichath Mandi",
+      "name": "Thenil Pollichath Mandi",
       "categoryId": "days-special",
       "group": "Weekly Chef Specials",
       "diet": "non-veg",
@@ -350,11 +350,11 @@
             },
             {
               "label": "Half",
-              "price": 550
+              "price": 520
             },
             {
               "label": "Full",
-              "price": 1050
+              "price": 1020
             }
           ]
         },
