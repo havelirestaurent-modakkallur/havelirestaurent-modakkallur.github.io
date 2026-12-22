@@ -1058,14 +1058,16 @@
     },
     {
       "id": "item-watermelon-juice",
+      "name": "Watermelon Juice",
       "categoryId": "drinks",
       "group": "Fresh Juices",
-      "name": "Watermelon Juice",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "single",
-      "price": 80
+      "price": 70
     },
     {
       "id": "item-abc-juice",
