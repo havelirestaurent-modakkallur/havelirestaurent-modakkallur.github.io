@@ -305,26 +305,27 @@
     },
     {
       "id": "item-pepper-alfaham-Mandi",
+      "name": "Pepper Alfaham Mandi",
       "categoryId": "Mandi",
       "group": "Alfaham Mandi",
-      "name": "Pepper Alfaham Mandi",
-      "note": "Crushed Malabar black pepper marinade grilled to perfection",
       "diet": "non-veg",
+      "day": "",
+      "note": "Crushed Malabar black pepper marinade grilled to perfection",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 260
+          "price": 250
         },
         {
           "label": "Half",
-          "price": 510
+          "price": 490
         },
         {
           "label": "Full",
-          "price": 1000
+          "price": 970
         }
       ]
     },
