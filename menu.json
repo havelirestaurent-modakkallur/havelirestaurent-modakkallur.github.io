@@ -840,14 +840,25 @@
     },
     {
       "id": "item-french-fries",
+      "name": "French Fries",
       "categoryId": "starters-breads",
       "group": "Starters",
-      "name": "French Fries",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
-      "pricingType": "single",
-      "price": 100
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Half",
+          "price": 80
+        },
+        {
+          "label": "Full",
+          "price": 120
+        }
+      ]
     },
     {
       "id": "item-kerala-porata",
