@@ -956,14 +956,16 @@
     },
     {
       "id": "item-passion-fruit-mojito",
+      "name": "Passion Fruit Mojito",
       "categoryId": "drinks",
       "group": "Mojitos",
-      "name": "Passion Fruit Mojito",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "single",
-      "price": 80
+      "price": 90
     },
     {
       "id": "item-green-apple-mojito",
