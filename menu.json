@@ -1139,6 +1139,19 @@
       "available": true,
       "pricingType": "market",
       "priceLabel": "Pre-Order Only(1 Day Prior )"
+    },
+    {
+      "id": "item-watermelon-mojito-mxz6ib0f",
+      "name": "Watermelon Mojito",
+      "categoryId": "drinks",
+      "group": "Mojitos",
+      "diet": "veg",
+      "day": "",
+      "note": "",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
     }
   ]
 }
