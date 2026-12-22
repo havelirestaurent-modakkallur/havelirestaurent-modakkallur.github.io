@@ -1109,6 +1109,19 @@
       "available": true,
       "pricingType": "single",
       "price": 100
+    },
+    {
+      "id": "item-lime-mint-mojito-mxz6ovjq",
+      "name": "Lime & Mint Mojito",
+      "categoryId": "drinks",
+      "group": "Mojitos",
+      "diet": "veg",
+      "day": "",
+      "note": "",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
     }
   ]
 }
