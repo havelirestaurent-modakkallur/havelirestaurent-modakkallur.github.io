@@ -1086,6 +1086,19 @@
       "available": true,
       "pricingType": "single",
       "price": 100
+    },
+    {
+      "id": "item-magli-biriyani-mxz5g9g6",
+      "name": "Magli Biriyani",
+      "categoryId": "biriyani",
+      "group": "Fresh Dum & Specials",
+      "diet": "non-veg",
+      "day": "",
+      "note": "",
+      "signature": true,
+      "available": false,
+      "pricingType": "market",
+      "priceLabel": "Pre-Order Only(1 Day Prior )"
     }
   ]
 }
