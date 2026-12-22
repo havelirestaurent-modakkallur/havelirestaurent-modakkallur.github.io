@@ -906,7 +906,7 @@
     },
     {
       "id": "item-toasted-salad",
-      "name": "Toasted Salad",
+      "name": "Toassed Salad",
       "categoryId": "starters-breads",
       "group": "Salads",
       "diet": "veg",
