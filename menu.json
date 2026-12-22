@@ -994,18 +994,6 @@
       "price": 100
     },
     {
-      "id": "item-sharjah-shake",
-      "categoryId": "drinks",
-      "group": "Thick Shakes",
-      "name": "Sharjah Shake",
-      "note": "Malabar classic creamy banana & roasted peanut shake",
-      "diet": "veg",
-      "signature": true,
-      "available": true,
-      "pricingType": "single",
-      "price": 90
-    },
-    {
       "id": "item-lime-juice",
       "categoryId": "drinks",
       "group": "Fresh Juices",
