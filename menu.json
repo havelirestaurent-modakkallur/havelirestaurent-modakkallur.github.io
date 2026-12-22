@@ -73,18 +73,19 @@
   "items": [
     {
       "id": "item-beef-mandhi",
+      "name": "Beef Mandhi",
       "categoryId": "mandhi",
       "group": "Surbiya Yemen Mandhi",
-      "name": "Beef Mandhi",
-      "note": "Traditional Yemen-style slow-cooked beef with aromatic spiced rice",
       "diet": "non-veg",
+      "day": "",
+      "note": "Traditional Yemen-style slow-cooked beef with aromatic spiced rice",
       "signature": true,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 300
+          "price": 301
         },
         {
           "label": "Half",
