@@ -906,14 +906,16 @@
     },
     {
       "id": "item-toasted-salad",
+      "name": "Toasted Salad",
       "categoryId": "starters-breads",
       "group": "Salads",
-      "name": "Toasted Salad",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "single",
-      "price": 80
+      "price": 100
     },
     {
       "id": "item-green-salad",
