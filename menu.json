@@ -21,18 +21,18 @@
   },
   "categories": [
     {
-      "id": "mandhi",
-      "tab": "Mandhi",
-      "title": "Mandhi",
+      "id": "Mandi",
+      "tab": "Mandi",
+      "title": "Mandi",
       "badge": "Slow-Cooked",
-      "description": "Traditional Yemen-style and charcoal Alfaham Mandhi served with fragrant spiced rice, dakos chutney & garlic mayo."
+      "description": "Traditional Yemen-style and charcoal Alfaham Mandi served with fragrant spiced rice, dakos chutney & garlic mayo."
     },
     {
       "id": "days-special",
       "tab": "Days Special",
       "title": "Days Special",
       "badge": "Mon – Wed",
-      "description": "Exclusive chef creations available on select weekdays — available with Mandhi rice or Alfaham only."
+      "description": "Exclusive chef creations available on select weekdays — available with Mandi rice or Alfaham only."
     },
     {
       "id": "alfaham",
@@ -72,10 +72,10 @@
   ],
   "items": [
     {
-      "id": "item-beef-mandhi",
-      "name": "Beef Mandhi",
-      "categoryId": "mandhi",
-      "group": "Surbiya Yemen Mandhi",
+      "id": "item-beef-Mandi",
+      "name": "Beef Mandi",
+      "categoryId": "Mandi",
+      "group": "Surbiya Yemen Mandi",
       "diet": "non-veg",
       "day": "",
       "note": "Traditional Yemen-style slow-cooked beef with aromatic spiced rice",
@@ -98,10 +98,10 @@
       ]
     },
     {
-      "id": "item-mutton-mandhi",
-      "categoryId": "mandhi",
-      "group": "Surbiya Yemen Mandhi",
-      "name": "Mutton Mandhi",
+      "id": "item-mutton-Mandi",
+      "categoryId": "Mandi",
+      "group": "Surbiya Yemen Mandi",
+      "name": "Mutton Mandi",
       "note": "Slow-cooked tender mutton infused with Arabian spices",
       "diet": "non-veg",
       "signature": true,
@@ -123,10 +123,10 @@
       ]
     },
     {
-      "id": "item-fish-mandhi",
-      "categoryId": "mandhi",
-      "group": "Surbiya Yemen Mandhi",
-      "name": "Fish Mandhi",
+      "id": "item-fish-Mandi",
+      "categoryId": "Mandi",
+      "group": "Surbiya Yemen Mandi",
+      "name": "Fish Mandi",
       "note": "Price depends on available fresh catch — please ask our waiter for today's rate",
       "diet": "non-veg",
       "signature": false,
@@ -135,11 +135,11 @@
       "priceLabel": "Market Price"
     },
     {
-      "id": "item-beef-pollichath-mandhi",
-      "categoryId": "mandhi",
-      "group": "Beef & Shawaay Mandhi",
-      "name": "Beef Pollichath Mandhi",
-      "note": "Kerala-style spiced seared beef served over fragrant Mandhi rice",
+      "id": "item-beef-pollichath-Mandi",
+      "categoryId": "Mandi",
+      "group": "Beef & Shawaay Mandi",
+      "name": "Beef Pollichath Mandi",
+      "note": "Kerala-style spiced seared beef served over fragrant Mandi rice",
       "diet": "non-veg",
       "signature": false,
       "available": true,
@@ -160,10 +160,10 @@
       ]
     },
     {
-      "id": "item-normal-shawaiya-mandhi",
-      "categoryId": "mandhi",
-      "group": "Beef & Shawaay Mandhi",
-      "name": "Normal Shawaiya Mandhi",
+      "id": "item-normal-shawaiya-Mandi",
+      "categoryId": "Mandi",
+      "group": "Beef & Shawaay Mandi",
+      "name": "Normal Shawaiya Mandi",
       "note": "Rotisserie roasted Arabian chicken served with spiced rice",
       "diet": "non-veg",
       "signature": false,
@@ -185,11 +185,11 @@
       ]
     },
     {
-      "id": "item-sultani-alfaham-mandhi",
-      "categoryId": "mandhi",
-      "group": "Alfaham Mandhi",
-      "name": "Sultani Alfaham Mandhi",
-      "note": "House royal charcoal-grilled Alfaham over fragrant Mandhi rice",
+      "id": "item-sultani-alfaham-Mandi",
+      "categoryId": "Mandi",
+      "group": "Alfaham Mandi",
+      "name": "Sultani Alfaham Mandi",
+      "note": "House royal charcoal-grilled Alfaham over fragrant Mandi rice",
       "diet": "non-veg",
       "signature": true,
       "available": true,
@@ -210,11 +210,11 @@
       ]
     },
     {
-      "id": "item-honey-chilli-mandhi",
-      "categoryId": "mandhi",
-      "group": "Alfaham Mandhi",
-      "name": "Honey Chilli Mandhi",
-      "note": "Sweet and spicy glazed charcoal chicken with Mandhi rice",
+      "id": "item-honey-chilli-Mandi",
+      "categoryId": "Mandi",
+      "group": "Alfaham Mandi",
+      "name": "Honey Chilli Mandi",
+      "note": "Sweet and spicy glazed charcoal chicken with Mandi rice",
       "diet": "non-veg",
       "signature": false,
       "available": true,
@@ -235,11 +235,11 @@
       ]
     },
     {
-      "id": "item-eri-eri-alfaham-mandhi",
-      "categoryId": "mandhi",
-      "group": "Alfaham Mandhi",
-      "name": "Eri Eri Alfaham Mandhi",
-      "note": "Fiery signature spice-rubbed charcoal chicken with Mandhi rice",
+      "id": "item-eri-eri-alfaham-Mandi",
+      "categoryId": "Mandi",
+      "group": "Alfaham Mandi",
+      "name": "Eri Eri Alfaham Mandi",
+      "note": "Fiery signature spice-rubbed charcoal chicken with Mandi rice",
       "diet": "non-veg",
       "signature": false,
       "available": true,
@@ -260,10 +260,10 @@
       ]
     },
     {
-      "id": "item-afghani-alfaham-mandhi",
-      "categoryId": "mandhi",
-      "group": "Alfaham Mandhi",
-      "name": "Afghani Alfaham Mandhi",
+      "id": "item-afghani-alfaham-Mandi",
+      "categoryId": "Mandi",
+      "group": "Alfaham Mandi",
+      "name": "Afghani Alfaham Mandi",
       "note": "Rich, creamy mild Afghani marinade grilled over charcoal",
       "diet": "non-veg",
       "signature": false,
@@ -285,10 +285,10 @@
       ]
     },
     {
-      "id": "item-kanthari-alfaham-mandhi",
-      "categoryId": "mandhi",
-      "group": "Alfaham Mandhi",
-      "name": "Eri Pori Kanthari Alfaham Mandhi",
+      "id": "item-kanthari-alfaham-Mandi",
+      "categoryId": "Mandi",
+      "group": "Alfaham Mandi",
+      "name": "Eri Pori Kanthari Alfaham Mandi",
       "note": "Bird's-eye Kanthari chilli kick infused into smoky grilled chicken",
       "diet": "non-veg",
       "signature": false,
@@ -310,10 +310,10 @@
       ]
     },
     {
-      "id": "item-pepper-alfaham-mandhi",
-      "categoryId": "mandhi",
-      "group": "Alfaham Mandhi",
-      "name": "Pepper Alfaham Mandhi",
+      "id": "item-pepper-alfaham-Mandi",
+      "categoryId": "Mandi",
+      "group": "Alfaham Mandi",
+      "name": "Pepper Alfaham Mandi",
       "note": "Crushed Malabar black pepper marinade grilled to perfection",
       "diet": "non-veg",
       "signature": false,
@@ -339,7 +339,7 @@
       "categoryId": "days-special",
       "group": "Weekly Chef Specials",
       "day": "Monday Special",
-      "name": "Theenil Pollichath Mandhi",
+      "name": "Theenil Pollichath Mandi",
       "note": "Available Mondays — rich roasted spice glaze with honey notes",
       "diet": "non-veg",
       "signature": true,
@@ -347,7 +347,7 @@
       "pricingType": "variants",
       "variants": [
         {
-          "label": "With Mandhi Rice",
+          "label": "With Mandi Rice",
           "prices": [
             {
               "label": "Quarter",
@@ -387,7 +387,7 @@
       "categoryId": "days-special",
       "group": "Weekly Chef Specials",
       "day": "Tuesday Special",
-      "name": "Kaalapoott Alfaham Mandhi",
+      "name": "Kaalapoott Alfaham Mandi",
       "note": "Available Tuesdays — rustic Malabar-spiced smoky charcoal special",
       "diet": "non-veg",
       "signature": true,
@@ -395,7 +395,7 @@
       "pricingType": "variants",
       "variants": [
         {
-          "label": "With Mandhi Rice",
+          "label": "With Mandi Rice",
           "prices": [
             {
               "label": "Quarter",
@@ -435,7 +435,7 @@
       "categoryId": "days-special",
       "group": "Weekly Chef Specials",
       "day": "Wednesday Special",
-      "name": "Cheesy Peri Peri Alfaham Mandhi",
+      "name": "Cheesy Peri Peri Alfaham Mandi",
       "note": "Available Wednesdays — peri-peri grilled chicken topped with molten cheese",
       "diet": "non-veg",
       "signature": true,
@@ -443,7 +443,7 @@
       "pricingType": "variants",
       "variants": [
         {
-          "label": "With Mandhi Rice",
+          "label": "With Mandi Rice",
           "prices": [
             {
               "label": "Quarter",
