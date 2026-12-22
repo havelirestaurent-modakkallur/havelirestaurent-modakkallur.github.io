@@ -68,6 +68,13 @@
       "title": "Mojitos, Shakes & Juices",
       "badge": "Chilled",
       "description": "Muddled fruit mojitos, creamy thick shakes, and freshly pressed seasonal juices."
+    },
+    {
+      "id": "shawarma",
+      "tab": "Shawarma",
+      "title": "Shawarma",
+      "badge": "Specialty",
+      "description": ""
     }
   ],
   "items": [
