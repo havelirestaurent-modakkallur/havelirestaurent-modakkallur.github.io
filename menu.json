@@ -527,25 +527,27 @@
     },
     {
       "id": "item-eri-eri-alfaham",
+      "name": "Eri Eri Alfaham",
       "categoryId": "alfaham",
       "group": "Alfaham Only",
-      "name": "Eri Eri Alfaham",
       "diet": "non-veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 190
+          "price": 160
         },
         {
           "label": "Half",
-          "price": 360
+          "price": 310
         },
         {
           "label": "Full",
-          "price": 680
+          "price": 600
         }
       ]
     },
