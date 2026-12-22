@@ -124,26 +124,27 @@
     },
     {
       "id": "item-beef-pollichath-Mandi",
+      "name": "Beef Pollichath Mandi",
       "categoryId": "Mandi",
       "group": "Beef & Shawaay Mandi",
-      "name": "Beef Pollichath Mandi",
-      "note": "Kerala-style spiced seared beef served over fragrant Mandi rice",
       "diet": "non-veg",
+      "day": "",
+      "note": "Kerala-style spiced seared beef served over fragrant Mandi rice",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 270
+          "price": 260
         },
         {
           "label": "Half",
-          "price": 490
+          "price": 510
         },
         {
           "label": "Full",
-          "price": 950
+          "price": 1000
         }
       ]
     },
