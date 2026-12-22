@@ -107,8 +107,21 @@
       "note": "Slow-cooked tender mutton infused with Arabian spices",
       "signature": true,
       "available": true,
-      "pricingType": "market",
-      "priceLabel": "Pre-Order only(1 Day Prior)"
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 450
+        },
+        {
+          "label": "Half",
+          "price": 880
+        },
+        {
+          "label": "Full",
+          "price": 1740
+        }
+      ]
     },
     {
       "id": "item-fish-Mandi",
