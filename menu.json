@@ -1213,6 +1213,32 @@
       "available": true,
       "pricingType": "single",
       "price": 130
+    },
+    {
+      "id": "item-shawaya-mxz8hpwh",
+      "name": "Shawaya",
+      "categoryId": "alfaham",
+      "group": "Shawaya",
+      "diet": "non-veg",
+      "day": "",
+      "note": "",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 150
+        },
+        {
+          "label": "Half",
+          "price": 300
+        },
+        {
+          "label": "Full",
+          "price": 580
+        }
+      ]
     }
   ]
 }
