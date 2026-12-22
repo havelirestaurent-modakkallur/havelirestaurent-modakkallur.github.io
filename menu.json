@@ -201,11 +201,12 @@
     },
     {
       "id": "item-honey-chilli-Mandi",
+      "name": "Honey Chilli Mandi",
       "categoryId": "Mandi",
       "group": "Alfaham Mandi",
-      "name": "Honey Chilli Mandi",
-      "note": "Sweet and spicy glazed charcoal chicken with Mandi rice",
       "diet": "non-veg",
+      "day": "",
+      "note": "Sweet and spicy glazed charcoal chicken with Mandi rice",
       "signature": false,
       "available": true,
       "pricingType": "portions",
@@ -216,11 +217,11 @@
         },
         {
           "label": "Half",
-          "price": 460
+          "price": 470
         },
         {
           "label": "Full",
-          "price": 900
+          "price": 920
         }
       ]
     },
