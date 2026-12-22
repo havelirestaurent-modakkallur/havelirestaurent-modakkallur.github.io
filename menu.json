@@ -175,18 +175,19 @@
     },
     {
       "id": "item-sultani-alfaham-Mandi",
+      "name": "Sultani Alfaham Mandi",
       "categoryId": "Mandi",
       "group": "Alfaham Mandi",
-      "name": "Sultani Alfaham Mandi",
-      "note": "House royal charcoal-grilled Alfaham over fragrant Mandi rice",
       "diet": "non-veg",
+      "day": "",
+      "note": "House royal charcoal-grilled Alfaham over fragrant Mandi rice",
       "signature": true,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 220
+          "price": 210
         },
         {
           "label": "Half",
