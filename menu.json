@@ -253,11 +253,12 @@
     },
     {
       "id": "item-afghani-alfaham-Mandi",
+      "name": "Afghani Alfaham Mandi",
       "categoryId": "Mandi",
       "group": "Alfaham Mandi",
-      "name": "Afghani Alfaham Mandi",
-      "note": "Rich, creamy mild Afghani marinade grilled over charcoal",
       "diet": "non-veg",
+      "day": "",
+      "note": "Rich, creamy mild Afghani marinade grilled over charcoal",
       "signature": false,
       "available": true,
       "pricingType": "portions",
@@ -268,11 +269,11 @@
         },
         {
           "label": "Half",
-          "price": 550
+          "price": 520
         },
         {
           "label": "Full",
-          "price": 1000
+          "price": 1020
         }
       ]
     },
