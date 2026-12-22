@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haveli Restaurant — Arabian Cuisine Digital Menu</title>
+  <link rel="icon" href="./haveli-logo.jpg" type="image/jpeg" />
+  <meta name="description" content="Haveli Restaurant Arabian Cuisine — Surbiya Yemen Mandhi, Charcoal Alfaham, Days Special, Biriyani, Sulthan Fried Rice, Starters, Mojitos & Shakes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Royal Arabian Arch Header -->
+  <header class="arabian-hero" id="top">
+    <div class="hero-pattern" aria-hidden="true"></div>
+
+    <!-- Subtle top corner utilities -->
+    <div class="hero-util-row">
+      <a id="navMapsLink" href="https://maps.app.goo.gl/eCWRurxh1HLYGcT99" target="_blank" rel="noopener noreferrer" class="hero-util-pill" title="Open Location on Google Maps">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+        <span>Directions</span>
+      </a>
+      <div class="hero-util-right">
+        <button id="openQrBtn" class="hero-util-pill" type="button" title="Table QR Code">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+          <span>QR</span>
+        </button>
+        <button id="openAdminBtn" class="hero-util-pill owner-pill" type="button" title="Hotel Owner Login">
+          <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          <span id="adminTriggerLabel">Owner</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-center">
+      <div class="arch-logo-wrap">
+        <img id="heroLogo" src="./haveli-logo.jpg" alt="Haveli Restaurant Logo" class="hero-logo-img" />
+      </div>
+
+      <h1 class="brand-heading" id="heroName">HAVELI RESTAURANT</h1>
+      <div class="brand-ornament" aria-hidden="true">
+        <span class="orn-line"></span>
+        <span class="orn-star">✦</span>
+        <span class="orn-sub" id="navBrandSub">ARABIAN CUISINE</span>
+        <span class="orn-star">✦</span>
+        <span class="orn-line"></span>
+      </div>
+      <p class="hero-tagline" id="heroTagline">Taste Beyond Tradition • A Menu of Signature Flavours</p>
+
+      <a id="heroAddressLink" href="https://maps.app.goo.gl/eCWRurxh1HLYGcT99" target="_blank" rel="noopener noreferrer" class="hero-address-link">
+        <span id="heroAddress">Koonanchery Mukk, Near Malabar Medical College, Modakkallur</span>
+        <span class="maps-arrow">Maps ↗</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Simple Single Sticky Bar: Search + Category Tabs -->
+  <div class="sticky-nav" id="stickyControls">
+    <div class="sticky-inner">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="searchInput" type="search" placeholder="Search Mandhi, Alfaham, Biriyani..." autocomplete="off" />
+        <button id="clearSearch" type="button" aria-label="Clear search">✕</button>
+      </div>
+      <nav class="tabs-scroll" id="tabsBar" aria-label="Menu Categories"></nav>
+    </div>
+  </div>
+
+  <!-- Clean Printable-Style Menu Body -->
+  <main class="menu-page">
+    <div id="menuContainer"></div>
+    <div class="empty-state" id="emptyState">
+      <strong>No dishes found</strong>
+      <p>Try searching for "Mandhi", "Alfaham", "Biriyani", "Fried Rice", or "Juice".</p>
+      <button type="button" id="resetFiltersBtn" class="btn-secondary-sm">View Full Menu</button>
+    </div>
+  </main>
+
+  <!-- Warm Arabian Footer -->
+  <footer class="site-footer">
+    <div class="footer-card">
+      <div class="footer-brand-row">
+        <img src="./haveli-logo.jpg" alt="Haveli Restaurant" class="footer-logo" />
+        <div>
+          <h3 id="footerBrandName">HAVELI RESTAURANT</h3>
+          <p id="footerStory"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <a id="footerMapsBtn" href="https://maps.app.goo.gl/eCWRurxh1HLYGcT99" target="_blank" rel="noopener noreferrer" class="btn-maps-gold">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          Open Location in Google Maps
+        </a>
+        <p class="footer-note">All prices in INR (₹). Please let our waiter know your order, spice preference, or any allergies.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: Table QR Code Standee -->
+  <div class="modal-backdrop" id="qrModal" aria-hidden="true">
+    <div class="modal-sheet qr-sheet" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="modal-kicker">SCAN TO VIEW MENU</span>
+          <h2 id="qrModalTitle">Haveli Table QR Code</h2>
+        </div>
+        <button type="button" class="modal-close" data-close="qrModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body qr-modal-body">
+        <div class="qr-standee-card" id="qrStandeeCard">
+          <img src="./haveli-logo.jpg" alt="Haveli Logo" class="qr-card-logo" />
+          <p class="qr-card-heading">Scan for Digital Menu</p>
+          <div class="qr-image-wrap">
+            <img id="qrCodeImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="QR Code to Haveli Digital Menu" />
+          </div>
+          <p class="qr-card-sub">Browse dishes &amp; daily specials, then order with your waiter</p>
+          <span class="qr-card-loc">Koonanchery Mukk, Modakkallur</span>
+        </div>
+
+        <div class="qr-url-editor">
+          <label for="qrUrlInput">Live Menu Link Encoded in QR:</label>
+          <div class="qr-url-row">
+            <input type="url" id="qrUrlInput" placeholder="https://abinsuresh618-ai.github.io/haveli-digital-menu/" />
+            <button type="button" id="refreshQrBtn" class="btn-secondary">Update QR</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <a id="downloadQrBtn" class="btn-secondary" download="haveli-menu-qr.png" href="#">Download QR PNG</a>
+        <button type="button" id="printQrBtn" class="btn-primary">Print Table Card</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Owner Admin Password Login -->
+  <div class="modal-backdrop" id="adminLoginModal" aria-hidden="true">
+    <div class="modal-sheet login-sheet" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="modal-kicker">HOTEL OWNER ACCESS</span>
+          <h2 id="loginModalTitle">Admin Sign In</h2>
+        </div>
+        <button type="button" class="modal-close" data-close="adminLoginModal" aria-label="Close">✕</button>
+      </div>
+      <form id="adminLoginForm" class="modal-body">
+        <div class="login-brand-row">
+          <img src="./haveli-logo.jpg" alt="Haveli Logo" class="login-logo" />
+          <p>Enter the owner password to edit menu prices, mark dishes sold out, add new items, or publish live updates.</p>
+        </div>
+
+        <label class="form-field">
+          <span>Owner Password</span>
+          <div class="password-wrap">
+            <input type="password" id="adminPasswordInput" required autocomplete="current-password" placeholder="Enter admin password" />
+            <button type="button" id="togglePwBtn" class="pw-toggle" aria-label="Show password">Show</button>
+          </div>
+        </label>
+
+        <div class="form-error" id="loginErrorMsg" role="alert"></div>
+
+        <button type="submit" class="btn-primary-full" id="loginSubmitBtn">Unlock Admin Panel</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 3: Owner Admin Dashboard -->
+  <div class="modal-backdrop" id="adminPanelModal" aria-hidden="true">
+    <div class="modal-sheet admin-sheet" role="dialog" aria-modal="true" aria-labelledby="adminPanelTitle">
+      <div class="modal-head admin-head">
+        <div>
+          <span class="modal-kicker">HAVELI OWNER CONSOLE</span>
+          <h2 id="adminPanelTitle">Menu Management</h2>
+        </div>
+        <div class="admin-head-actions">
+          <span class="sync-status-pill" id="syncStatusPill">Local Only</span>
+          <button type="button" id="adminLogoutBtn" class="btn-ghost-sm">Sign Out</button>
+          <button type="button" class="modal-close" data-close="adminPanelModal" aria-label="Close">✕</button>
+        </div>
+      </div>
+
+      <div class="admin-tabs" role="tablist">
+        <button type="button" class="admin-tab active" data-admin-tab="items">Menu Items</button>
+        <button type="button" class="admin-tab" data-admin-tab="categories">Categories</button>
+        <button type="button" class="admin-tab" data-admin-tab="hotel">Hotel &amp; Maps</button>
+        <button type="button" class="admin-tab" data-admin-tab="security">Live Auto-Sync &amp; Password</button>
+      </div>
+
+      <div class="modal-body admin-body">
+        <!-- GitHub Auto-Sync Status Banner -->
+        <div class="gh-sync-banner unconfigured" id="ghSyncBanner">
+          <div id="ghSyncBannerText">
+            <strong>Live GitHub Auto-Update not connected on this device</strong>
+            Go to <b>Live Auto-Sync &amp; Password</b> to paste your GitHub token once so every edit auto-publishes live to all customers.
+          </div>
+          <button type="button" id="ghSyncBannerBtn" class="btn-sync-now">Setup Auto-Sync</button>
+        </div>
+
+        <!-- Tab: Items -->
+        <div class="admin-pane active" id="adminPane-items">
+          <div class="admin-toolbar">
+            <input type="search" id="adminItemSearch" placeholder="Search items to edit..." />
+            <select id="adminCategoryFilter"></select>
+            <button type="button" id="addNewItemBtn" class="btn-primary">+ Add New Item</button>
+          </div>
+
+          <form id="itemEditorForm" class="editor-card" style="display:none;">
+            <div class="editor-card-head">
+              <h3 id="editorFormTitle">Add New Menu Item</h3>
+              <button type="button" id="cancelItemEditBtn" class="btn-ghost-sm">Cancel</button>
+            </div>
+            <input type="hidden" id="editItemId" />
+
+            <div class="form-grid-2">
+              <label class="form-field">
+                <span>Dish Name *</span>
+                <input type="text" id="editItemName" required placeholder="e.g. Peri Peri Alfaham Mandhi" />
+              </label>
+              <label class="form-field">
+                <span>Category *</span>
+                <select id="editItemCategory" required></select>
+              </label>
+            </div>
+
+            <div class="form-grid-3">
+              <label class="form-field">
+                <span>Sub-Group</span>
+                <input type="text" id="editItemGroup" placeholder="e.g. Alfaham Mandhi" />
+              </label>
+              <label class="form-field">
+                <span>Diet Type</span>
+                <select id="editItemDiet">
+                  <option value="non-veg">Non-Veg</option>
+                  <option value="veg">Veg</option>
+                  <option value="egg">Egg</option>
+                </select>
+              </label>
+              <label class="form-field">
+                <span>Day Badge (Optional)</span>
+                <input type="text" id="editItemDay" placeholder="e.g. Friday Special" />
+              </label>
+            </div>
+
+            <label class="form-field">
+              <span>Description / Note (Optional)</span>
+              <input type="text" id="editItemNote" placeholder="Short description for customers..." />
+            </label>
+
+            <label class="form-field">
+              <span>Pricing Structure</span>
+              <select id="editItemPricingType">
+                <option value="single">Single Fixed Price (e.g. ₹240)</option>
+                <option value="portions">Multiple Portions (Quarter / Half / Full)</option>
+                <option value="variants">Two Variants (e.g. With Mandhi Rice / Alfaham Only)</option>
+                <option value="market">Market Price (Ask Staff)</option>
+              </select>
+            </label>
+
+            <div id="pricingSingleBox" class="pricing-subbox">
+              <label class="form-field">
+                <span>Price (₹)</span>
+                <input type="number" id="editSinglePrice" min="0" step="1" placeholder="180" />
+              </label>
+            </div>
+
+            <div id="pricingMarketBox" class="pricing-subbox" style="display:none;">
+              <label class="form-field">
+                <span>Price Label</span>
+                <input type="text" id="editMarketLabel" value="Market Price" />
+              </label>
+            </div>
+
+            <div id="pricingPortionsBox" class="pricing-subbox" style="display:none;">
+              <div class="subbox-head">
+                <span>Portion Prices (₹)</span>
+                <button type="button" id="addPortionRowBtn" class="btn-ghost-sm">+ Add Portion</button>
+              </div>
+              <div id="portionRowsContainer" class="portion-rows"></div>
+            </div>
+
+            <div id="pricingVariantsBox" class="pricing-subbox" style="display:none;">
+              <p class="subbox-hint">Define two serving options (e.g. With Mandhi Rice &amp; Alfaham Only) with Quarter / Half / Full prices:</p>
+              <div id="variantRowsContainer" class="variant-editor-grid"></div>
+            </div>
+
+            <div class="checkbox-row">
+              <label class="check-label"><input type="checkbox" id="editItemSignature" /> ★ Mark as Chef's Signature</label>
+              <label class="check-label"><input type="checkbox" id="editItemAvailable" checked /> Available Today</label>
+            </div>
+
+            <div class="editor-actions">
+              <button type="submit" class="btn-primary" id="saveItemBtn">Save Dish</button>
+            </div>
+          </form>
+
+          <div id="adminItemsList" class="admin-items-list"></div>
+        </div>
+
+        <!-- Tab: Categories -->
+        <div class="admin-pane" id="adminPane-categories">
+          <form id="addCategoryForm" class="editor-card">
+            <h3>Add New Menu Category</h3>
+            <div class="form-grid-2">
+              <label class="form-field">
+                <span>Category Title *</span>
+                <input type="text" id="newCatTitle" required placeholder="e.g. Shawarma &amp; Grills" />
+              </label>
+              <label class="form-field">
+                <span>Badge Label</span>
+                <input type="text" id="newCatBadge" placeholder="e.g. Freshly Grilled" />
+              </label>
+            </div>
+            <label class="form-field">
+              <span>Short Description</span>
+              <input type="text" id="newCatDesc" placeholder="Brief description shown under the category header" />
+            </label>
+            <button type="submit" class="btn-primary">Create Category</button>
+          </form>
+
+          <div id="adminCategoriesList" class="admin-cat-list"></div>
+        </div>
+
+        <!-- Tab: Hotel & Maps -->
+        <div class="admin-pane" id="adminPane-hotel">
+          <form id="hotelInfoForm" class="editor-card">
+            <h3>Restaurant Details &amp; Google Maps Link</h3>
+            <div class="form-grid-2">
+              <label class="form-field">
+                <span>Restaurant Name</span>
+                <input type="text" id="hotelNameInput" required />
+              </label>
+              <label class="form-field">
+                <span>Cuisine Subtitle</span>
+                <input type="text" id="hotelSubInput" />
+              </label>
+            </div>
+            <label class="form-field">
+              <span>Tagline</span>
+              <input type="text" id="hotelTaglineInput" />
+            </label>
+            <label class="form-field">
+              <span>Address</span>
+              <input type="text" id="hotelAddressInput" />
+            </label>
+            <label class="form-field">
+              <span>Google Maps URL</span>
+              <input type="url" id="hotelMapsInput" />
+            </label>
+            <label class="form-field">
+              <span>About / Brand Story</span>
+              <textarea id="hotelStoryInput" rows="3"></textarea>
+            </label>
+            <button type="submit" class="btn-primary">Save Restaurant Details</button>
+          </form>
+        </div>
+
+        <!-- Tab: Live Auto-Sync & Password -->
+        <div class="admin-pane" id="adminPane-security">
+          <form id="githubSyncForm" class="editor-card">
+            <h3>1-Tap Live Auto-Publish (GitHub Pages)</h3>
+            <p class="subbox-hint">
+              Paste a GitHub Fine-Grained Personal Access Token with <strong>Contents: Read and write</strong> access to
+              <code>abinsuresh618-ai/haveli-digital-menu</code>. It is saved only on this device—every menu edit will automatically commit <code>menu.json</code> and update the live site for all customers within ~30–60 seconds!
+            </p>
+            <label class="form-field">
+              <span>GitHub Personal Access Token (saved only in this browser)</span>
+              <input type="password" id="ghTokenInput" placeholder="github_pat_..." autocomplete="off" />
+            </label>
+            <div class="backup-actions">
+              <button type="submit" class="btn-primary">Save Token &amp; Enable Live Auto-Sync</button>
+              <button type="button" id="ghPublishNowBtn" class="btn-secondary">Publish Now</button>
+              <button type="button" id="ghClearTokenBtn" class="btn-danger-outline">Remove Token</button>
+            </div>
+          </form>
+
+          <form id="changePasswordForm" class="editor-card">
+            <h3>Change Owner Admin Password</h3>
+            <div class="form-grid-2">
+              <label class="form-field">
+                <span>Current Password</span>
+                <input type="password" id="currentPwInput" required />
+              </label>
+              <label class="form-field">
+                <span>New Password (min 4 chars)</span>
+                <input type="password" id="newPwInput" required minlength="4" />
+              </label>
+            </div>
+            <button type="submit" class="btn-primary">Update Password</button>
+          </form>
+
+          <div class="editor-card">
+            <h3>Manual Backup &amp; Sync</h3>
+            <p class="subbox-hint">Download the latest <code>menu.json</code> backup or reload directly from the live GitHub file.</p>
+            <div class="backup-actions">
+              <button type="button" id="exportMenuBtn" class="btn-secondary">Download menu.json</button>
+              <button type="button" id="reloadLiveBtn" class="btn-danger-outline">Discard Local Draft &amp; Reload Live</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./qrcode.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

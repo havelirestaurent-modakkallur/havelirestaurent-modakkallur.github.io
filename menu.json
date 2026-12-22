@@ -1,0 +1,1080 @@
+{
+  "version": 2,
+  "github": {
+    "owner": "abinsuresh618-ai",
+    "repo": "haveli-digital-menu",
+    "branch": "main",
+    "path": "menu.json"
+  },
+  "auth": {
+    "salt": "haveli_menu_2026_salt_v1",
+    "hash": "cc99ca3a065bd1ced3b2e5ae977b1bcd7d749712c414c088260a2b821197d65e"
+  },
+  "restaurant": {
+    "name": "Haveli Restaurant",
+    "subtitle": "Arabian Cuisine",
+    "tagline": "Taste Beyond Tradition • A Menu of Signature Flavours",
+    "story": "At Haveli, we bring the rich and loved flavours of the Arab world to your table. Our menu blends classic Arabian dishes with popular favourites inspired by flavours from India, Africa and Kerala — crafted with aromatic spices, fresh ingredients, and warm Arabian hospitality.",
+    "address": "Koonanchery Mukk, Near Malabar Medical College, Modakkallur",
+    "mapsUrl": "https://maps.app.goo.gl/eCWRurxh1HLYGcT99",
+    "currency": "₹"
+  },
+  "categories": [
+    {
+      "id": "mandhi",
+      "tab": "Mandhi",
+      "title": "Mandhi",
+      "badge": "Slow-Cooked",
+      "description": "Traditional Yemen-style and charcoal Alfaham Mandhi served with fragrant spiced rice, dakos chutney & garlic mayo."
+    },
+    {
+      "id": "days-special",
+      "tab": "Days Special",
+      "title": "Days Special",
+      "badge": "Mon – Wed",
+      "description": "Exclusive chef creations available on select weekdays — available with Mandhi rice or Alfaham only."
+    },
+    {
+      "id": "alfaham",
+      "tab": "Alfaham",
+      "title": "Alfaham",
+      "badge": "Charcoal Grilled",
+      "description": "Juicy Arabian spiced chicken grilled over glowing charcoal, served with kuboos & garlic toum."
+    },
+    {
+      "id": "biriyani",
+      "tab": "Biriyani",
+      "title": "Biriyani",
+      "badge": "Authentic Dum",
+      "description": "Rich flavours, authentic taste — slow-steamed in sealed copper handis."
+    },
+    {
+      "id": "fried-rice",
+      "tab": "Fried Rice",
+      "title": "Fried Rice",
+      "badge": "Wok-Tossed",
+      "description": "Freshly wok-tossed with aromatic spices, classic flavours & fiery Schezwan varieties."
+    },
+    {
+      "id": "starters-breads",
+      "tab": "Starters & Breads",
+      "title": "Starters, Breads & Salads",
+      "badge": "Sides & Small Plates",
+      "description": "Coastal Kerala starters, freshly griddled breads, and crisp garden salads."
+    },
+    {
+      "id": "drinks",
+      "tab": "Drinks & Shakes",
+      "title": "Mojitos, Shakes & Juices",
+      "badge": "Chilled",
+      "description": "Muddled fruit mojitos, creamy thick shakes, and freshly pressed seasonal juices."
+    }
+  ],
+  "items": [
+    {
+      "id": "item-beef-mandhi",
+      "categoryId": "mandhi",
+      "group": "Surbiya Yemen Mandhi",
+      "name": "Beef Mandhi",
+      "note": "Traditional Yemen-style slow-cooked beef with aromatic spiced rice",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 300
+        },
+        {
+          "label": "Half",
+          "price": 580
+        },
+        {
+          "label": "Full",
+          "price": 1100
+        }
+      ]
+    },
+    {
+      "id": "item-mutton-mandhi",
+      "categoryId": "mandhi",
+      "group": "Surbiya Yemen Mandhi",
+      "name": "Mutton Mandhi",
+      "note": "Slow-cooked tender mutton infused with Arabian spices",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 450
+        },
+        {
+          "label": "Half",
+          "price": 560
+        },
+        {
+          "label": "Full",
+          "price": 1550
+        }
+      ]
+    },
+    {
+      "id": "item-fish-mandhi",
+      "categoryId": "mandhi",
+      "group": "Surbiya Yemen Mandhi",
+      "name": "Fish Mandhi",
+      "note": "Price depends on available fresh catch — please ask our waiter for today's rate",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "market",
+      "priceLabel": "Market Price"
+    },
+    {
+      "id": "item-beef-pollichath-mandhi",
+      "categoryId": "mandhi",
+      "group": "Beef & Shawaay Mandhi",
+      "name": "Beef Pollichath Mandhi",
+      "note": "Kerala-style spiced seared beef served over fragrant Mandhi rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 270
+        },
+        {
+          "label": "Half",
+          "price": 490
+        },
+        {
+          "label": "Full",
+          "price": 950
+        }
+      ]
+    },
+    {
+      "id": "item-normal-shawaiya-mandhi",
+      "categoryId": "mandhi",
+      "group": "Beef & Shawaay Mandhi",
+      "name": "Normal Shawaiya Mandhi",
+      "note": "Rotisserie roasted Arabian chicken served with spiced rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 210
+        },
+        {
+          "label": "Half",
+          "price": 420
+        },
+        {
+          "label": "Full",
+          "price": 800
+        }
+      ]
+    },
+    {
+      "id": "item-sultani-alfaham-mandhi",
+      "categoryId": "mandhi",
+      "group": "Alfaham Mandhi",
+      "name": "Sultani Alfaham Mandhi",
+      "note": "House royal charcoal-grilled Alfaham over fragrant Mandhi rice",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 220
+        },
+        {
+          "label": "Half",
+          "price": 410
+        },
+        {
+          "label": "Full",
+          "price": 800
+        }
+      ]
+    },
+    {
+      "id": "item-honey-chilli-mandhi",
+      "categoryId": "mandhi",
+      "group": "Alfaham Mandhi",
+      "name": "Honey Chilli Mandhi",
+      "note": "Sweet and spicy glazed charcoal chicken with Mandhi rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 240
+        },
+        {
+          "label": "Half",
+          "price": 460
+        },
+        {
+          "label": "Full",
+          "price": 900
+        }
+      ]
+    },
+    {
+      "id": "item-eri-eri-alfaham-mandhi",
+      "categoryId": "mandhi",
+      "group": "Alfaham Mandhi",
+      "name": "Eri Eri Alfaham Mandhi",
+      "note": "Fiery signature spice-rubbed charcoal chicken with Mandhi rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 230
+        },
+        {
+          "label": "Half",
+          "price": 450
+        },
+        {
+          "label": "Full",
+          "price": 900
+        }
+      ]
+    },
+    {
+      "id": "item-afghani-alfaham-mandhi",
+      "categoryId": "mandhi",
+      "group": "Alfaham Mandhi",
+      "name": "Afghani Alfaham Mandhi",
+      "note": "Rich, creamy mild Afghani marinade grilled over charcoal",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 270
+        },
+        {
+          "label": "Half",
+          "price": 550
+        },
+        {
+          "label": "Full",
+          "price": 1000
+        }
+      ]
+    },
+    {
+      "id": "item-kanthari-alfaham-mandhi",
+      "categoryId": "mandhi",
+      "group": "Alfaham Mandhi",
+      "name": "Eri Pori Kanthari Alfaham Mandhi",
+      "note": "Bird's-eye Kanthari chilli kick infused into smoky grilled chicken",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 240
+        },
+        {
+          "label": "Half",
+          "price": 460
+        },
+        {
+          "label": "Full",
+          "price": 900
+        }
+      ]
+    },
+    {
+      "id": "item-pepper-alfaham-mandhi",
+      "categoryId": "mandhi",
+      "group": "Alfaham Mandhi",
+      "name": "Pepper Alfaham Mandhi",
+      "note": "Crushed Malabar black pepper marinade grilled to perfection",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 260
+        },
+        {
+          "label": "Half",
+          "price": 510
+        },
+        {
+          "label": "Full",
+          "price": 1000
+        }
+      ]
+    },
+    {
+      "id": "item-monday-theenil",
+      "categoryId": "days-special",
+      "group": "Weekly Chef Specials",
+      "day": "Monday Special",
+      "name": "Theenil Pollichath Mandhi",
+      "note": "Available Mondays — rich roasted spice glaze with honey notes",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "variants",
+      "variants": [
+        {
+          "label": "With Mandhi Rice",
+          "prices": [
+            {
+              "label": "Quarter",
+              "price": 280
+            },
+            {
+              "label": "Half",
+              "price": 550
+            },
+            {
+              "label": "Full",
+              "price": 1050
+            }
+          ]
+        },
+        {
+          "label": "Alfaham Only",
+          "prices": [
+            {
+              "label": "Quarter",
+              "price": 210
+            },
+            {
+              "label": "Half",
+              "price": 400
+            },
+            {
+              "label": "Full",
+              "price": 780
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-tuesday-kaalapoott",
+      "categoryId": "days-special",
+      "group": "Weekly Chef Specials",
+      "day": "Tuesday Special",
+      "name": "Kaalapoott Alfaham Mandhi",
+      "note": "Available Tuesdays — rustic Malabar-spiced smoky charcoal special",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "variants",
+      "variants": [
+        {
+          "label": "With Mandhi Rice",
+          "prices": [
+            {
+              "label": "Quarter",
+              "price": 270
+            },
+            {
+              "label": "Half",
+              "price": 550
+            },
+            {
+              "label": "Full",
+              "price": 1030
+            }
+          ]
+        },
+        {
+          "label": "Alfaham Only",
+          "prices": [
+            {
+              "label": "Quarter",
+              "price": 220
+            },
+            {
+              "label": "Half",
+              "price": 420
+            },
+            {
+              "label": "Full",
+              "price": 800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-wednesday-cheesy-periperi",
+      "categoryId": "days-special",
+      "group": "Weekly Chef Specials",
+      "day": "Wednesday Special",
+      "name": "Cheesy Peri Peri Alfaham Mandhi",
+      "note": "Available Wednesdays — peri-peri grilled chicken topped with molten cheese",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "variants",
+      "variants": [
+        {
+          "label": "With Mandhi Rice",
+          "prices": [
+            {
+              "label": "Quarter",
+              "price": 270
+            },
+            {
+              "label": "Half",
+              "price": 540
+            },
+            {
+              "label": "Full",
+              "price": 1050
+            }
+          ]
+        },
+        {
+          "label": "Alfaham Only",
+          "prices": [
+            {
+              "label": "Quarter",
+              "price": 220
+            },
+            {
+              "label": "Half",
+              "price": 420
+            },
+            {
+              "label": "Full",
+              "price": 800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "item-sulthani-alfaham",
+      "categoryId": "alfaham",
+      "group": "Alfaham Only",
+      "name": "Sulthani Alfaham",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 180
+        },
+        {
+          "label": "Half",
+          "price": 350
+        },
+        {
+          "label": "Full",
+          "price": 650
+        }
+      ]
+    },
+    {
+      "id": "item-honey-chilli-alfaham",
+      "categoryId": "alfaham",
+      "group": "Alfaham Only",
+      "name": "Honey Chilli Alfaham",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 190
+        },
+        {
+          "label": "Half",
+          "price": 360
+        },
+        {
+          "label": "Full",
+          "price": 680
+        }
+      ]
+    },
+    {
+      "id": "item-eri-eri-alfaham",
+      "categoryId": "alfaham",
+      "group": "Alfaham Only",
+      "name": "Eri Eri Alfaham",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 190
+        },
+        {
+          "label": "Half",
+          "price": 360
+        },
+        {
+          "label": "Full",
+          "price": 680
+        }
+      ]
+    },
+    {
+      "id": "item-afghani-alfaham",
+      "categoryId": "alfaham",
+      "group": "Alfaham Only",
+      "name": "Afghani Alfaham",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 200
+        },
+        {
+          "label": "Half",
+          "price": 380
+        },
+        {
+          "label": "Full",
+          "price": 740
+        }
+      ]
+    },
+    {
+      "id": "item-kanthari-alfaham",
+      "categoryId": "alfaham",
+      "group": "Alfaham Only",
+      "name": "Eri Pori Kanthari Alfaham",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 200
+        },
+        {
+          "label": "Half",
+          "price": 380
+        },
+        {
+          "label": "Full",
+          "price": 740
+        }
+      ]
+    },
+    {
+      "id": "item-pepper-alfaham",
+      "categoryId": "alfaham",
+      "group": "Alfaham Only",
+      "name": "Pepper Alfaham",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Quarter",
+          "price": 190
+        },
+        {
+          "label": "Half",
+          "price": 350
+        },
+        {
+          "label": "Full",
+          "price": 680
+        }
+      ]
+    },
+    {
+      "id": "item-twins-biriyani",
+      "categoryId": "biriyani",
+      "group": "Fresh Dum & Specials",
+      "name": "Twins Biriyani (Full)",
+      "note": "Generous full portion served with raita & pickle",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 180
+    },
+    {
+      "id": "item-dum-biriyani",
+      "categoryId": "biriyani",
+      "group": "Fresh Dum & Specials",
+      "name": "Dum Biriyani",
+      "note": "Fragrant Malabar chicken dum biriyani",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Half",
+          "price": 100
+        },
+        {
+          "label": "Full",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": "item-beef-biriyani",
+      "categoryId": "biriyani",
+      "group": "Fresh Dum & Specials",
+      "name": "Beef Biriyani",
+      "note": "Slow-braised spiced beef layered with aromatic kaima rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "portions",
+      "prices": [
+        {
+          "label": "Half",
+          "price": 110
+        },
+        {
+          "label": "Full",
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": "item-veg-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Classic & Signature",
+      "name": "Veg Fried Rice",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 150
+    },
+    {
+      "id": "item-egg-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Classic & Signature",
+      "name": "Egg Fried Rice",
+      "diet": "egg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 160
+    },
+    {
+      "id": "item-chicken-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Classic & Signature",
+      "name": "Chicken Fried Rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 180
+    },
+    {
+      "id": "item-mixed-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Classic & Signature",
+      "name": "Mixed Fried Rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 220
+    },
+    {
+      "id": "item-sulthan-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Classic & Signature",
+      "name": "Sulthan Fried Rice",
+      "note": "Haveli's signature loaded wok-tossed fried rice with spiced chicken, egg & cashews",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "single",
+      "price": 240
+    },
+    {
+      "id": "item-schezwan-veg-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Schezwan",
+      "name": "Schezwan Veg Fried Rice",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 160
+    },
+    {
+      "id": "item-schezwan-egg-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Schezwan",
+      "name": "Schezwan Egg Fried Rice",
+      "diet": "egg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 180
+    },
+    {
+      "id": "item-schezwan-chicken-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Schezwan",
+      "name": "Schezwan Chicken Fried Rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 200
+    },
+    {
+      "id": "item-schezwan-mixed-fried-rice",
+      "categoryId": "fried-rice",
+      "group": "Schezwan",
+      "name": "Schezwan Mixed Fried Rice",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 230
+    },
+    {
+      "id": "item-thenga-manga-chemmeen",
+      "categoryId": "starters-breads",
+      "group": "Starters",
+      "name": "Thenga Manga Chemmeen",
+      "note": "Tangy raw mango & roasted coconut coastal prawn specialty",
+      "diet": "non-veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "single",
+      "price": 270
+    },
+    {
+      "id": "item-golden-fried-prawns",
+      "categoryId": "starters-breads",
+      "group": "Starters",
+      "name": "Golden Fried Prawns",
+      "note": "Crispy spiced prawns served with tangy dipping sauce",
+      "diet": "non-veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 250
+    },
+    {
+      "id": "item-peanut-masala",
+      "categoryId": "starters-breads",
+      "group": "Starters",
+      "name": "Peanut Masala",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 150
+    },
+    {
+      "id": "item-french-fries",
+      "categoryId": "starters-breads",
+      "group": "Starters",
+      "name": "French Fries",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 100
+    },
+    {
+      "id": "item-kerala-porata",
+      "categoryId": "starters-breads",
+      "group": "Breads",
+      "name": "Kerala Porata",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 15
+    },
+    {
+      "id": "item-kuboos",
+      "categoryId": "starters-breads",
+      "group": "Breads",
+      "name": "Kuboos",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 10
+    },
+    {
+      "id": "item-romali-roti",
+      "categoryId": "starters-breads",
+      "group": "Breads",
+      "name": "Romali Roti",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 20
+    },
+    {
+      "id": "item-chapathi",
+      "categoryId": "starters-breads",
+      "group": "Breads",
+      "name": "Chapathi",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 10
+    },
+    {
+      "id": "item-toasted-salad",
+      "categoryId": "starters-breads",
+      "group": "Salads",
+      "name": "Toasted Salad",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-green-salad",
+      "categoryId": "starters-breads",
+      "group": "Salads",
+      "name": "Green Salad",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-garden-salad",
+      "categoryId": "starters-breads",
+      "group": "Salads",
+      "name": "Garden Salad",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
+    },
+    {
+      "id": "item-pineapple-salad",
+      "categoryId": "starters-breads",
+      "group": "Salads",
+      "name": "Pineapple Salad",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 100
+    },
+    {
+      "id": "item-passion-fruit-mojito",
+      "categoryId": "drinks",
+      "group": "Mojitos",
+      "name": "Passion Fruit Mojito",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-green-apple-mojito",
+      "categoryId": "drinks",
+      "group": "Mojitos",
+      "name": "Green Apple Mojito",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-blackberry-mojito",
+      "categoryId": "drinks",
+      "group": "Mojitos",
+      "name": "Blackberry Mojito",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-mango-shake",
+      "categoryId": "drinks",
+      "group": "Thick Shakes",
+      "name": "Mango Shake",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
+    },
+    {
+      "id": "item-chikku-shake",
+      "categoryId": "drinks",
+      "group": "Thick Shakes",
+      "name": "Chikku Shake",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
+    },
+    {
+      "id": "item-apple-shake",
+      "categoryId": "drinks",
+      "group": "Thick Shakes",
+      "name": "Apple Shake",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
+    },
+    {
+      "id": "item-butter-shake",
+      "categoryId": "drinks",
+      "group": "Thick Shakes",
+      "name": "Butter Shake",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
+    },
+    {
+      "id": "item-sharjah-shake",
+      "categoryId": "drinks",
+      "group": "Thick Shakes",
+      "name": "Sharjah Shake",
+      "note": "Malabar classic creamy banana & roasted peanut shake",
+      "diet": "veg",
+      "signature": true,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
+    },
+    {
+      "id": "item-lime-juice",
+      "categoryId": "drinks",
+      "group": "Fresh Juices",
+      "name": "Lime Juice",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 20
+    },
+    {
+      "id": "item-mint-lime",
+      "categoryId": "drinks",
+      "group": "Fresh Juices",
+      "name": "Mint Lime",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 30
+    },
+    {
+      "id": "item-orange-juice",
+      "categoryId": "drinks",
+      "group": "Fresh Juices",
+      "name": "Orange Juice",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-pineapple-juice",
+      "categoryId": "drinks",
+      "group": "Fresh Juices",
+      "name": "Pineapple Juice",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-grape-juice",
+      "categoryId": "drinks",
+      "group": "Fresh Juices",
+      "name": "Grape Juice",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-watermelon-juice",
+      "categoryId": "drinks",
+      "group": "Fresh Juices",
+      "name": "Watermelon Juice",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 80
+    },
+    {
+      "id": "item-abc-juice",
+      "categoryId": "drinks",
+      "group": "Fresh Juices",
+      "name": "ABC Juice",
+      "note": "Fresh Apple, Beetroot & Carrot cold-pressed blend",
+      "diet": "veg",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 100
+    }
+  ]
+}
