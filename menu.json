@@ -1045,14 +1045,16 @@
     },
     {
       "id": "item-grape-juice",
+      "name": "Grape Juice",
       "categoryId": "drinks",
       "group": "Fresh Juices",
-      "name": "Grape Juice",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "single",
-      "price": 80
+      "price": 70
     },
     {
       "id": "item-watermelon-juice",
