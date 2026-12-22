@@ -1187,6 +1187,19 @@
       "available": true,
       "pricingType": "single",
       "price": 110
+    },
+    {
+      "id": "item-kuboos-plate-mxz78fps",
+      "name": "Kuboos Plate",
+      "categoryId": "shawarma",
+      "group": "Specials",
+      "diet": "non-veg",
+      "day": "",
+      "note": "",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 120
     }
   ]
 }
