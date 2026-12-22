@@ -553,25 +553,27 @@
     },
     {
       "id": "item-afghani-alfaham",
+      "name": "Afghani Alfaham",
       "categoryId": "alfaham",
       "group": "Alfaham Only",
-      "name": "Afghani Alfaham",
       "diet": "non-veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 200
+          "price": 180
         },
         {
           "label": "Half",
-          "price": 380
+          "price": 350
         },
         {
           "label": "Full",
-          "price": 740
+          "price": 680
         }
       ]
     },
