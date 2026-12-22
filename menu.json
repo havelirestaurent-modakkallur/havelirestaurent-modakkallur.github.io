@@ -411,15 +411,15 @@
           "prices": [
             {
               "label": "Quarter",
-              "price": 220
+              "price": 200
             },
             {
               "label": "Half",
-              "price": 420
+              "price": 380
             },
             {
               "label": "Full",
-              "price": 800
+              "price": 740
             }
           ]
         }
