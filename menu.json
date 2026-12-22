@@ -994,17 +994,6 @@
       "price": 100
     },
     {
-      "id": "item-butter-shake",
-      "categoryId": "drinks",
-      "group": "Thick Shakes",
-      "name": "Butter Shake",
-      "diet": "veg",
-      "signature": false,
-      "available": true,
-      "pricingType": "single",
-      "price": 90
-    },
-    {
       "id": "item-sharjah-shake",
       "categoryId": "drinks",
       "group": "Thick Shakes",
