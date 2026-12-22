@@ -644,22 +644,23 @@
     },
     {
       "id": "item-dum-biriyani",
+      "name": "Dum Biriyani",
       "categoryId": "biriyani",
       "group": "Fresh Dum & Specials",
-      "name": "Dum Biriyani",
-      "note": "Fragrant Malabar chicken dum biriyani",
       "diet": "non-veg",
-      "signature": true,
+      "day": "",
+      "note": "Fragrant Malabar chicken dum biriyani",
+      "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Half",
-          "price": 100
+          "price": 130
         },
         {
           "label": "Full",
-          "price": 140
+          "price": 180
         }
       ]
     },
