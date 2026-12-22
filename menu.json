@@ -703,10 +703,12 @@
     },
     {
       "id": "item-veg-fried-rice",
+      "name": "Veg Fried Rice",
       "categoryId": "fried-rice",
       "group": "Classic & Signature",
-      "name": "Veg Fried Rice",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "single",
