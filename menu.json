@@ -982,14 +982,16 @@
     },
     {
       "id": "item-blackberry-mojito",
+      "name": "Black Current Mojito",
       "categoryId": "drinks",
       "group": "Mojitos",
-      "name": "Blackberry Mojito",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "single",
-      "price": 80
+      "price": 100
     },
     {
       "id": "item-mango-shake",
