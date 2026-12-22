@@ -666,22 +666,23 @@
     },
     {
       "id": "item-beef-biriyani",
+      "name": "Beef Biriyani",
       "categoryId": "biriyani",
       "group": "Fresh Dum & Specials",
-      "name": "Beef Biriyani",
-      "note": "Slow-braised spiced beef layered with aromatic kaima rice",
       "diet": "non-veg",
+      "day": "",
+      "note": "Slow-braised spiced beef layered with aromatic kaima rice",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Half",
-          "price": 110
+          "price": 140
         },
         {
           "label": "Full",
-          "price": 150
+          "price": 190
         }
       ]
     },
