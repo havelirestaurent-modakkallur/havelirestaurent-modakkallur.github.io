@@ -631,15 +631,16 @@
     },
     {
       "id": "item-twins-biriyani",
+      "name": "Twins Biriyani (Full)",
       "categoryId": "biriyani",
       "group": "Fresh Dum & Specials",
-      "name": "Twins Biriyani (Full)",
-      "note": "Generous full portion served with raita & pickle",
       "diet": "non-veg",
-      "signature": false,
+      "day": "",
+      "note": "Generous full portion served with raita, pappad & pickle",
+      "signature": true,
       "available": true,
       "pricingType": "single",
-      "price": 180
+      "price": 220
     },
     {
       "id": "item-dum-biriyani",
