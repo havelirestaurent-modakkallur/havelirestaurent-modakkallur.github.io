@@ -1096,7 +1096,7 @@
       "day": "",
       "note": "",
       "signature": true,
-      "available": false,
+      "available": true,
       "pricingType": "market",
       "priceLabel": "Pre-Order Only(1 Day Prior )"
     }
