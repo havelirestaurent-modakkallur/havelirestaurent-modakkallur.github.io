@@ -1019,14 +1019,16 @@
     },
     {
       "id": "item-orange-juice",
+      "name": "Orange Juice",
       "categoryId": "drinks",
       "group": "Fresh Juices",
-      "name": "Orange Juice",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "single",
-      "price": 80
+      "price": 70
     },
     {
       "id": "item-pineapple-juice",
