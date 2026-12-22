@@ -579,25 +579,27 @@
     },
     {
       "id": "item-kanthari-alfaham",
+      "name": "Eri Pori Kanthari Alfaham",
       "categoryId": "alfaham",
       "group": "Alfaham Only",
-      "name": "Eri Pori Kanthari Alfaham",
       "diet": "non-veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 200
+          "price": 170
         },
         {
           "label": "Half",
-          "price": 380
+          "price": 320
         },
         {
           "label": "Full",
-          "price": 740
+          "price": 620
         }
       ]
     },
