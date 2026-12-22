@@ -1161,6 +1161,19 @@
           "price": 340
         }
       ]
+    },
+    {
+      "id": "item-kuboos-roll-mxz75d5r",
+      "name": "Kuboos Roll",
+      "categoryId": "shawarma",
+      "group": "Specials",
+      "diet": "non-veg",
+      "day": "",
+      "note": "",
+      "signature": false,
+      "available": true,
+      "pricingType": "single",
+      "price": 90
     }
   ]
 }
