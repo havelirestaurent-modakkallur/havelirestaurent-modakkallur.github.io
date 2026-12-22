@@ -1489,3 +1489,130 @@ textarea {
   color: var(--gold-bright);
   border: 1px solid rgba(235, 200, 109, 0.4);
 }
+
+/* Category Reordering & Management */
+.cat-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.cat-section-head h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.28rem;
+  color: var(--emerald);
+}
+
+.cat-section-hint {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.cat-order-save-bar {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border: 1.5px solid #059669;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #064e3b;
+}
+
+.admin-cat-list {
+  display: flex !important;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-cat-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+
+.admin-cat-card.dragging {
+  opacity: 0.5;
+  border-color: var(--emerald);
+}
+
+.admin-cat-card.drag-over {
+  border-top: 3px solid var(--emerald);
+  background: #f5fcf8;
+}
+
+.cat-card-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 180px;
+  flex: 1;
+}
+
+.cat-drag-handle {
+  color: #9b8c71;
+  font-size: 1rem;
+  cursor: grab;
+  user-select: none;
+  padding: 2px 4px;
+}
+
+.cat-pos-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--parchment);
+  border: 1px solid var(--line);
+  color: var(--emerald-deep);
+  font-size: 0.74rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cat-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.cat-move-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--parchment-light);
+  color: var(--emerald-deep);
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.14s, border-color 0.14s;
+}
+
+.cat-move-btn:hover:not(:disabled) {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: var(--gold-bright);
+}
+
+.cat-move-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}

@@ -82,6 +82,7 @@
     isAdmin: sessionStorage.getItem("haveli_gh_admin") === "1",
     ghToken: localStorage.getItem(TOKEN_KEY) || "",
     hasUnsyncedDraft: false,
+    categoryOrderDirty: false,
     syncing: false
   };
 
@@ -233,6 +234,8 @@
 
       localStorage.removeItem(DRAFT_KEY);
       STATE.hasUnsyncedDraft = false;
+      STATE.categoryOrderDirty = false;
+      updateCatOrderBar();
       showToast("Published live to GitHub! Updates appear for customers in ~30–60s.");
       return true;
     } catch (err) {
@@ -651,18 +654,133 @@
     });
   }
 
+  function updateCatOrderBar() {
+    const bar = el("catOrderSaveBar");
+    if (bar) bar.style.display = STATE.categoryOrderDirty ? "flex" : "none";
+  }
+
+  function moveCategory(fromIdx, toIdx) {
+    const cats = STATE.data.categories;
+    if (toIdx < 0 || toIdx >= cats.length || fromIdx === toIdx) return;
+    const [moved] = cats.splice(fromIdx, 1);
+    cats.splice(toIdx, 0, moved);
+    STATE.categoryOrderDirty = true;
+    localStorage.setItem(DRAFT_KEY, JSON.stringify(STATE.data));
+    STATE.hasUnsyncedDraft = true;
+    updateSyncUI();
+    updateCatOrderBar();
+    renderTabs();
+    renderMenu();
+    populateAdminPanel();
+  }
+
+  function openCategoryEditor(cat) {
+    const form = el("categoryEditorForm");
+    form.style.display = "flex";
+    el("catEditorTitle").textContent = `Edit Category: ${cat.title}`;
+    el("editCatId").value = cat.id;
+    el("editCatTitle").value = cat.title || "";
+    el("editCatTab").value = cat.tab || cat.title || "";
+    el("editCatBadge").value = cat.badge || "";
+    el("editCatDesc").value = cat.description || "";
+    form.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
   function renderAdminCategoriesList() {
+    updateCatOrderBar();
     const counts = {};
     STATE.data.items.forEach((it) => { counts[it.categoryId] = (counts[it.categoryId] || 0) + 1; });
-    el("adminCategoriesList").innerHTML = STATE.data.categories
+    const cats = STATE.data.categories;
+    const listEl = el("adminCategoriesList");
+
+    listEl.innerHTML = cats
       .map(
-        (c) => `
-        <div class="admin-cat-card">
-          <strong style="display:block;color:var(--emerald-deep);font-size:0.94rem;">${escapeHTML(c.title)}</strong>
-          <span style="font-size:0.76rem;color:var(--muted);">${counts[c.id] || 0} items • ${escapeHTML(c.badge || "")}</span>
+        (c, idx) => `
+        <div class="admin-cat-card" draggable="true" data-cat-idx="${idx}" data-cat-id="${escapeHTML(c.id)}">
+          <div class="cat-card-left">
+            <span class="cat-drag-handle" title="Drag to reorder">⋮⋮</span>
+            <span class="cat-pos-badge">${idx + 1}</span>
+            <div>
+              <strong style="display:block;color:var(--emerald-deep);font-size:0.94rem;">${escapeHTML(c.title)}</strong>
+              <span style="font-size:0.75rem;color:var(--muted);">Tab: ${escapeHTML(c.tab || c.title)} • ${counts[c.id] || 0} items${c.badge ? ` • ${escapeHTML(c.badge)}` : ""}</span>
+            </div>
+          </div>
+          <div class="cat-card-actions">
+            <button type="button" class="cat-move-btn" data-move-up="${idx}" ${idx === 0 ? "disabled" : ""} title="Move Up" aria-label="Move ${escapeHTML(c.title)} up">↑</button>
+            <button type="button" class="cat-move-btn" data-move-down="${idx}" ${idx === cats.length - 1 ? "disabled" : ""} title="Move Down" aria-label="Move ${escapeHTML(c.title)} down">↓</button>
+            <button type="button" class="btn-secondary-sm" data-edit-cat="${escapeHTML(c.id)}">Rename</button>
+            <button type="button" class="btn-ghost-sm" style="color:#b91c1c;" data-del-cat="${escapeHTML(c.id)}">Delete</button>
+          </div>
         </div>`
       )
       .join("");
+
+    listEl.querySelectorAll("[data-move-up]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.dataset.moveUp);
+        moveCategory(idx, idx - 1);
+      });
+    });
+
+    listEl.querySelectorAll("[data-move-down]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.dataset.moveDown);
+        moveCategory(idx, idx + 1);
+      });
+    });
+
+    listEl.querySelectorAll("[data-edit-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const cat = STATE.data.categories.find((c) => c.id === btn.dataset.editCat);
+        if (cat) openCategoryEditor(cat);
+      });
+    });
+
+    listEl.querySelectorAll("[data-del-cat]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const cat = STATE.data.categories.find((c) => c.id === btn.dataset.delCat);
+        if (!cat) return;
+        const n = counts[cat.id] || 0;
+        if (n > 0) {
+          showToast(`Cannot delete "${cat.title}" while it still has ${n} dish(es). Move or delete those dishes first.`);
+          return;
+        }
+        if (!confirm(`Delete empty category "${cat.title}"?`)) return;
+        STATE.data.categories = STATE.data.categories.filter((c) => c.id !== cat.id);
+        renderTabs();
+        renderMenu();
+        populateAdminPanel();
+        await saveAndMaybeSync(`Delete category: ${cat.title}`);
+      });
+    });
+
+    // Desktop drag-and-drop support
+    let dragFromIdx = null;
+    listEl.querySelectorAll(".admin-cat-card").forEach((card) => {
+      card.addEventListener("dragstart", (e) => {
+        dragFromIdx = Number(card.dataset.catIdx);
+        card.classList.add("dragging");
+        e.dataTransfer.effectAllowed = "move";
+      });
+      card.addEventListener("dragend", () => {
+        card.classList.remove("dragging");
+        listEl.querySelectorAll(".admin-cat-card").forEach((c) => c.classList.remove("drag-over"));
+      });
+      card.addEventListener("dragover", (e) => {
+        e.preventDefault();
+        e.dataTransfer.dropEffect = "move";
+        listEl.querySelectorAll(".admin-cat-card").forEach((c) => c.classList.remove("drag-over"));
+        card.classList.add("drag-over");
+      });
+      card.addEventListener("drop", (e) => {
+        e.preventDefault();
+        const toIdx = Number(card.dataset.catIdx);
+        if (dragFromIdx !== null && dragFromIdx !== toIdx) {
+          moveCategory(dragFromIdx, toIdx);
+        }
+        dragFromIdx = null;
+      });
+    });
   }
 
   function togglePricingBoxes(type) {
@@ -856,6 +974,34 @@
       renderMenu();
       populateAdminPanel();
       await saveAndMaybeSync(id ? `Update dish: ${name}` : `Add dish: ${name}`);
+    });
+
+    el("saveCatOrderBtn").addEventListener("click", async () => {
+      STATE.categoryOrderDirty = false;
+      updateCatOrderBar();
+      await saveAndMaybeSync("Rearrange Haveli menu categories");
+    });
+
+    el("cancelCatEditBtn").addEventListener("click", () => {
+      el("categoryEditorForm").style.display = "none";
+    });
+
+    el("categoryEditorForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const id = el("editCatId").value.trim();
+      const title = el("editCatTitle").value.trim();
+      if (!id || !title) return;
+      const cat = STATE.data.categories.find((c) => c.id === id);
+      if (!cat) return;
+      cat.title = title;
+      cat.tab = el("editCatTab").value.trim() || title;
+      cat.badge = el("editCatBadge").value.trim();
+      cat.description = el("editCatDesc").value.trim();
+      el("categoryEditorForm").style.display = "none";
+      renderTabs();
+      renderMenu();
+      populateAdminPanel();
+      await saveAndMaybeSync(`Rename category to: ${title}`);
     });
 
     el("addCategoryForm").addEventListener("submit", async (e) => {

@@ -65,7 +65,7 @@
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input id="searchInput" type="search" placeholder="Search Mandhi, Alfaham, Biriyani..." autocomplete="off" />
+        <input id="searchInput" type="search" placeholder="Search Mandi, Alfaham, Shawarma, Biriyani..." autocomplete="off" />
         <button id="clearSearch" type="button" aria-label="Clear search">✕</button>
       </div>
       <nav class="tabs-scroll" id="tabsBar" aria-label="Menu Categories"></nav>
@@ -77,7 +77,7 @@
     <div id="menuContainer"></div>
     <div class="empty-state" id="emptyState">
       <strong>No dishes found</strong>
-      <p>Try searching for "Mandhi", "Alfaham", "Biriyani", "Fried Rice", or "Juice".</p>
+      <p>Try searching for "Mandi", "Alfaham", "Shawarma", "Biriyani", or "Juice".</p>
       <button type="button" id="resetFiltersBtn" class="btn-secondary-sm">View Full Menu</button>
     </div>
   </main>
@@ -304,7 +304,49 @@
 
         <!-- Tab: Categories -->
         <div class="admin-pane" id="adminPane-categories">
-          <form id="addCategoryForm" class="editor-card">
+          <div class="cat-order-save-bar" id="catOrderSaveBar" style="display:none;">
+            <span>Category order changed — save to update the live menu!</span>
+            <button type="button" id="saveCatOrderBtn" class="btn-sync-now">Save &amp; Publish Order</button>
+          </div>
+
+          <form id="categoryEditorForm" class="editor-card" style="display:none;">
+            <div class="editor-card-head">
+              <h3 id="catEditorTitle">Edit Category</h3>
+              <button type="button" id="cancelCatEditBtn" class="btn-ghost-sm">Cancel</button>
+            </div>
+            <input type="hidden" id="editCatId" />
+            <div class="form-grid-2">
+              <label class="form-field">
+                <span>Category Title *</span>
+                <input type="text" id="editCatTitle" required placeholder="e.g. Alfaham &amp; Shawaya" />
+              </label>
+              <label class="form-field">
+                <span>Short Tab Label</span>
+                <input type="text" id="editCatTab" placeholder="Shown in top category tabs" />
+              </label>
+            </div>
+            <div class="form-grid-2">
+              <label class="form-field">
+                <span>Badge Label</span>
+                <input type="text" id="editCatBadge" placeholder="e.g. Charcoal Grilled" />
+              </label>
+              <label class="form-field">
+                <span>Short Description</span>
+                <input type="text" id="editCatDesc" placeholder="Brief description (optional)" />
+              </label>
+            </div>
+            <div class="editor-actions">
+              <button type="submit" class="btn-primary">Save Category Changes</button>
+            </div>
+          </form>
+
+          <div class="cat-section-head">
+            <h3>Rearrange &amp; Edit Categories</h3>
+            <span class="cat-section-hint">Use ↑ / ↓ (or drag) to change order</span>
+          </div>
+          <div id="adminCategoriesList" class="admin-cat-list"></div>
+
+          <form id="addCategoryForm" class="editor-card" style="margin-top:16px;">
             <h3>Add New Menu Category</h3>
             <div class="form-grid-2">
               <label class="form-field">
@@ -322,8 +364,6 @@
             </label>
             <button type="submit" class="btn-primary">Create Category</button>
           </form>
-
-          <div id="adminCategoriesList" class="admin-cat-list"></div>
         </div>
 
         <!-- Tab: Hotel & Maps -->
