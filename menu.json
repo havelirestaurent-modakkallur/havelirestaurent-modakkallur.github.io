@@ -605,25 +605,27 @@
     },
     {
       "id": "item-pepper-alfaham",
+      "name": "Pepper Alfaham",
       "categoryId": "alfaham",
       "group": "Alfaham Only",
-      "name": "Pepper Alfaham",
       "diet": "non-veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 190
+          "price": 170
         },
         {
           "label": "Half",
-          "price": 350
+          "price": 320
         },
         {
           "label": "Full",
-          "price": 680
+          "price": 620
         }
       ]
     },
