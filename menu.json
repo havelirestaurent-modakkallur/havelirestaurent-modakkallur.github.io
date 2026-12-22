@@ -379,12 +379,12 @@
     },
     {
       "id": "item-tuesday-kaalapoott",
+      "name": "Kaalapoott Alfaham Mandi",
       "categoryId": "days-special",
       "group": "Weekly Chef Specials",
-      "day": "Tuesday Special",
-      "name": "Kaalapoott Alfaham Mandi",
-      "note": "Available Tuesdays — rustic Malabar-spiced smoky charcoal special",
       "diet": "non-veg",
+      "day": "Tuesday Special",
+      "note": "Available Tuesdays — rustic Malabar-spiced smoky charcoal special",
       "signature": true,
       "available": true,
       "pricingType": "variants",
@@ -402,7 +402,7 @@
             },
             {
               "label": "Full",
-              "price": 1030
+              "price": 1050
             }
           ]
         },
