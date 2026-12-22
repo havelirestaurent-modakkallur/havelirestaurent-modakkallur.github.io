@@ -99,28 +99,16 @@
     },
     {
       "id": "item-mutton-Mandi",
+      "name": "Mutton Mandi",
       "categoryId": "Mandi",
       "group": "Surbiya Yemen Mandi",
-      "name": "Mutton Mandi",
-      "note": "Slow-cooked tender mutton infused with Arabian spices",
       "diet": "non-veg",
+      "day": "",
+      "note": "Slow-cooked tender mutton infused with Arabian spices",
       "signature": true,
       "available": true,
-      "pricingType": "portions",
-      "prices": [
-        {
-          "label": "Quarter",
-          "price": 450
-        },
-        {
-          "label": "Half",
-          "price": 560
-        },
-        {
-          "label": "Full",
-          "price": 1550
-        }
-      ]
+      "pricingType": "market",
+      "priceLabel": "Pre-Order only(1 Day Prior)"
     },
     {
       "id": "item-fish-Mandi",
