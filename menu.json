@@ -501,25 +501,27 @@
     },
     {
       "id": "item-honey-chilli-alfaham",
+      "name": "Honey Chilli Alfaham",
       "categoryId": "alfaham",
       "group": "Alfaham Only",
-      "name": "Honey Chilli Alfaham",
       "diet": "non-veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 190
+          "price": 170
         },
         {
           "label": "Half",
-          "price": 360
+          "price": 320
         },
         {
           "label": "Full",
-          "price": 680
+          "price": 620
         }
       ]
     },
