@@ -475,25 +475,27 @@
     },
     {
       "id": "item-sulthani-alfaham",
+      "name": "Sulthani Alfaham",
       "categoryId": "alfaham",
       "group": "Alfaham Only",
-      "name": "Sulthani Alfaham",
       "diet": "non-veg",
-      "signature": true,
+      "day": "",
+      "note": "",
+      "signature": false,
       "available": true,
       "pricingType": "portions",
       "prices": [
         {
           "label": "Quarter",
-          "price": 180
+          "price": 160
         },
         {
           "label": "Half",
-          "price": 350
+          "price": 300
         },
         {
           "label": "Full",
-          "price": 650
+          "price": 580
         }
       ]
     },
