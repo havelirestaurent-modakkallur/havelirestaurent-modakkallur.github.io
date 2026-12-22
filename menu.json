@@ -943,14 +943,16 @@
     },
     {
       "id": "item-pineapple-salad",
+      "name": "Pineapple Salad",
       "categoryId": "starters-breads",
       "group": "Salads",
-      "name": "Pineapple Salad",
       "diet": "veg",
+      "day": "",
+      "note": "",
       "signature": false,
       "available": true,
       "pricingType": "single",
-      "price": 100
+      "price": 120
     },
     {
       "id": "item-passion-fruit-mojito",
